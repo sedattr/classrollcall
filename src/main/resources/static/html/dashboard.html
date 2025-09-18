@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Teacher - Dashboard</title>
+
+        <style>
+            body {
+                font-family: Verdana, sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+                background-color: #e9ecef;
+                flex-direction: column;
+            }
+
+            .logo {
+                max-width: 15%;
+                height: auto;
+                margin-bottom: 50px;
+                margin-top: -100px;
+            }
+
+            .container {
+                font-family: Verdana, sans-serif;
+                background-color: white;
+                padding: 20px 40px;
+                border-radius: 12px;
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+                text-align: center;
+                width: 300px;
+            }
+
+            h1 {
+                font-size: 28px;
+                margin-bottom: 20px;
+                color: #343a40;
+            }
+
+            button {
+                font-family: Verdana, sans-serif;
+                height: 45px;
+                width: 100%;
+                font-size: 18px;
+                color: white;
+                background-color: #007bff;
+                border: none;
+                border-radius: 8px;
+                margin: 10px 0;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+
+            button:hover {
+                background-color: #0056b3;
+            }
+
+            button:active {
+                transform: scale(0.98);
+            }
+
+            button:last-of-type {
+                background-color: #dc3545;
+            }
+
+            button:last-of-type:hover {
+                background-color: #c82333;
+            }
+        </style>
+    </head>
+
+    <body>
+        <img src="../other/logo.png" alt="Logo" class="logo">
+        <div class="container">
+            <h1>DASHBOARD</h1>
+            <button id="help">Teacher Help (how to use)</button>
+            <button id="classes">Manage Classes</button>
+            <button id="lessons">Manage Lessons</button>
+            <button id="lesson">Create Lesson</button>
+            <button id="password">Change Password</button>
+            <button id="logout">Logout</button>
+        </div>
+
+        <script src="../javascript/dashboard.js"></script>
+    </body>
+</html>

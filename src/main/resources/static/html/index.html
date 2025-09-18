@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, initial-scale=1, maximum-scale=1">
+    <title>AGU Attendance</title>
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+            background-color: #e0e0e0;
+            font-family: Verdana, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: #f8f8f8;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+
+        .logo h1 {
+            font-size: 28px;
+            margin: 0;
+            color: #333;
+        }
+
+        .auth-buttons button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-left: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .auth-buttons button:hover {
+            background-color: #0056b3;
+        }
+
+        .slideshow-container {
+            width: 100%;
+            max-width: 1600px;
+            height: 70vh;
+            position: relative;
+            margin: 40px auto;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+
+        .slides {
+            display: none;
+            padding: 20px;
+            text-align: center;
+            color: #333;
+            position: absolute;
+            width: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .slides h2 {
+            font-size: 32px;
+            color: #007bff;
+        }
+
+        .slides p {
+            font-size: 20px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .dots {
+            text-align: center;
+            position: absolute;
+            bottom: 10px;
+            width: 100%;
+        }
+
+        .dot {
+            height: 15px;
+            width: 15px;
+            margin: 0 5px;
+            background-color: #bbb;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.6s ease;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background-color: #007bff;
+        }
+
+        footer {
+            background-color: #f1f1f1;
+            padding: 20px;
+            text-align: center;
+            font-size: 16px;
+            color: #555;
+            width: 100%;
+            margin-top: auto;
+        }
+
+        @media (max-width: 768px) {
+            .logo h1 {
+                font-size: 22px;
+            }
+
+            .auth-buttons button {
+                font-size: 14px;
+                padding: 8px 15px;
+            }
+
+            .slideshow-container {
+                height: 50vh;
+            }
+
+            .slides h2 {
+                font-size: 24px;
+            }
+
+            .slides p {
+                font-size: 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo img {
+                height: 40px;
+            }
+
+            .auth-buttons button {
+                font-size: 12px;
+                padding: 6px 10px;
+            }
+
+            .slides h2 {
+                font-size: 20px;
+            }
+
+            .slides p {
+                font-size: 14px;
+            }
+
+            .slideshow-container {
+                height: 40vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <div class="logo">
+        <img src="../other/logo.png" alt="AGU Attendance Logo">
+        <h1>AGU ATTENDANCE</h1>
+    </div>
+    <div class="auth-buttons">
+        <button id="attendLessonBtn">ATTEND LESSON</button>
+        <button id="teacherLoginBtn">TEACHER LOGIN</button>
+        <button id="adminLoginBtn">ADMIN LOGIN</button>
+    </div>
+</header>
+
+<section class="features">
+    <div class="slideshow-container">
+        <div class="slides active" id="slide1">
+            <h2>ADVANCED INSTRUCTOR SYSTEM</h2>
+            <p>With this system, each instructor can create his/her own classes and lessons.</p>
+        </div>
+        <div class="slides" id="slide2">
+            <h2>ADVANCED CLASS SYSTEM</h2>
+            <p>Each teacher can create as many classes as they want.</p>
+            <p>Each class has its own list of students and courses.</p>
+            <p>So you can keep all your attendance history.</p>
+        </div>
+        <div class="slides" id="slide3">
+            <h2>ATTENDANCE PROTECTION</h2>
+            <p>Attendance can only be taken 1 time on the same IP.</p>
+            <p>With the location system, people far away from the school cannot take attendance.</p>
+        </div>
+
+        <div class="dots">
+            <button class="dot active" id="dot1"></button>
+            <button class="dot" id="dot2"></button>
+            <button class="dot" id="dot3"></button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>contact: sedat.cakmak@agu.edu.tr</p>
+</footer>
+
+<script src="../javascript/index.js"></script>
+</body>
+</html>

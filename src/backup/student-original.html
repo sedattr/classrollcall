@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, initial-scale=1, maximum-scale=1">
+    <title>Student - Attendance</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #e9ecef;
+            flex-direction: column;
+        }
+
+        .logo {
+            max-width: 15%;
+            height: auto;
+            margin-bottom: 50px;
+            margin-top: -100px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 400px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #343a40;
+        }
+
+        input {
+            padding: 20px;
+            margin: 10px 0;
+            width: 100%;
+            font-size: 24px;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        button {
+            height: 50px;
+            font-size: 24px;
+            line-height: 50px;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+            box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        button:active {
+            background-color: #004494;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        #feedback {
+            color: red;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            input {
+                font-size: 18px;
+                padding: 15px;
+            }
+
+            button {
+                font-size: 20px;
+                height: 45px;
+                line-height: 45px;
+            }
+        }
+
+        .top-left {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .dashboard-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .dashboard-btn {
+            height: 50px;
+            font-size: 18px;
+            margin-right: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        .dashboard-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .dashboard-btn:active {
+            background-color: #004494;
+        }
+
+        footer {
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+<div class="top-left">
+    <div class="dashboard-container">
+        <button class="dashboard-btn" id="homePage">Home</button>
+    </div>
+</div>
+
+<img src="../other/logo.png" alt="Logo" class="logo">
+<div class="container">
+    <h1>STUDENT ATTENDANCE</h1>
+    <form id="studentForm">
+        <label for="studentId">Enter Student Number</label>
+        <input type="number" id="studentId" placeholder="Student Number" autocomplete="off" required>
+
+        <label for="lessonCode">Enter Lesson Code</label>
+        <input type="number" id="lessonCode" placeholder="Lesson Code" autocomplete="off" required>
+
+        <button id="submitBtn" class="formSubmit" type="submit">Attend</button>
+    </form>
+    <div id="feedback" class="error"></div>
+</div>
+
+<footer>
+    <p>made by sedat cakmak :)</p>
+</footer>
+<script src="../javascript/student.js"></script>
+</body>
+</html>

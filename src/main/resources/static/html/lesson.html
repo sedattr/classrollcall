@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Lesson Creator</title>
+        <style>
+            body {
+                font-family: Verdana, sans-serif;
+                margin: 0;
+                background-color: #e9ecef;
+            }
+            .container {
+                text-align: center;
+                margin: 20px;
+            }
+            h1 {
+                font-size: 28px;
+                margin-bottom: 20px;
+                color: #343a40;
+            }
+            label {
+                font-size: 18px;
+                margin: 10px 0;
+            }
+            select, input {
+                padding: 10px;
+                margin: 10px 0;
+                width: 300px;
+                font-size: 18px;
+                border: 1px solid #ced4da;
+                border-radius: 8px;
+                box-sizing: border-box;
+            }
+            select:focus, input:focus {
+                border-color: #007bff;
+                outline: none;
+            }
+            button {
+                height: 50px;
+                font-size: 18px;
+                line-height: 50px;
+                color: white;
+                background-color: #007bff;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background-color 0.3s ease, transform 0.1s ease;
+                width: 150px;
+                margin: 10px;
+            }
+            button:hover {
+                background-color: #0056b3;
+            }
+            button:active {
+                background-color: #004494;
+                transform: translateY(2px);
+            }
+            .error {
+                color: red;
+                margin-top: 15px;
+            }
+
+            #qrcode {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 25px auto;
+            }
+
+            .top-left {
+                position: absolute;
+                top: 20px;
+                left: 20px;
+            }
+
+            .dashboard-container {
+                display: flex;
+                align-items: center;
+            }
+
+            .dashboard-btn {
+                padding: 0;
+                height: 50px;
+                line-height: 50px;
+                font-size: 20px;
+                margin-right: 10px;
+                background-color: #007bff;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                transition: background-color 0.3s ease, transform 0.1s ease;
+            }
+            .dashboard-btn:hover {
+                background-color: #0056b3;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="top-left">
+            <div class="dashboard-container">
+                <button class="dashboard-btn" id="dashboardButton">Dashboard</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <h1>MANAGE LESSON</h1>
+
+            <div>
+                <label for="classSelect"></label><select id="classSelect"></select>
+            </div>
+
+            <div id="errorMessage" class="error"></div>
+
+            <div>
+                <button id="startLessonBtn" disabled>Start Lesson</button>
+                <button id="endLessonBtn" disabled>End Lesson</button>
+            </div>
+
+            <h1 id="lessonCode" style="display: none;">Lesson Code</h1>
+            <div id="qrcode"></div>
+        </div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+        <script src="../javascript/lesson.js"></script>
+    </body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Teacher - Dashboard</title>
+
+        <style>
+            body {
+                font-family: Verdana, sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+                background-color: #e9ecef;
+                flex-direction: column;
+            }
+
+            .container {
+                font-family: Verdana, sans-serif;
+                background-color: white;
+                padding: 20px 40px;
+                border-radius: 12px;
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+                text-align: center;
+                width: 90%;
+            }
+
+            h1 {
+                font-size: 28px;
+                margin-bottom: 20px;
+                color: #343a40;
+            }
+
+            button {
+                font-family: Verdana, sans-serif;
+                height: 45px;
+                width: 100%;
+                font-size: 18px;
+                color: white;
+                background-color: #007bff;
+                border: none;
+                border-radius: 8px;
+                margin: 10px 0;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+            }
+
+            .top-left {
+                position: absolute;
+                top: 20px;
+                left: 20px;
+            }
+
+            .dashboard-container {
+                display: flex;
+                align-items: center;
+            }
+
+            .dashboard-btn {
+                font-size: 20px;
+                margin-right: 10px;
+                color: white;
+                background-color: #007bff;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+            }
+
+            .dashboard-btn:hover {
+                background-color: #0056b3;
+            }
+        </style>
+    </head>
+
+    <body>
+    <div class="top-left">
+        <div class="dashboard-container">
+            <button class="dashboard-btn" id="dashboardButton">Dashboard</button>
+        </div>
+    </div>
+        <div class="container">
+            <h2>HOW TO CREATE LESSON?</h2>
+            <p>To start a new lesson, just press the "Start Lesson" button from the "Create Lesson" page. "Start Lesson" creates a new lesson everytime, so click once to start a lesson. Don't forget to end lesson with clicking to "End Lesson" button.</p>
+            <br>
+
+            <h2>HOW TO START THE EXISTING LESSON?</h2>
+            <p>Open the "Manage Lessons" page and click to the "Start Lesson" button under the lesson's name.</p>
+            <br>
+
+            <h2>HOW TO ADD/REMOVE ATTENDANCE?</h2>
+            <p>You can manage lesson attendance in "Manage Lessons" page. You can just add or remove attendances with clicking to add/remove attendance buttons in the lesson's row.</p>
+            <br>
+
+            <h2>MANAGE LESSONS PAGE</h2>
+            <p>You can view/manage attendance list for lessons. You can also export the attendance list to the excel file.</p>
+            <br>
+        </div>
+
+        <script src="../javascript/help.js"></script>
+    </body>
+</html>

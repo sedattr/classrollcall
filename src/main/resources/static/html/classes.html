@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Classes</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 0;
+            padding: 20px;
+            background-color: #e9ecef;
+        }
+
+        .container {
+            background-color: white;
+            padding: 20px 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #343a40;
+        }
+
+        select, input, textarea {
+            padding: 10px;
+            margin: 10px 0;
+            width: 100%;
+            font-size: 18px;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        select:focus, input:focus, textarea:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        textarea {
+            min-height: 100px;
+            max-height: 300px;
+            overflow-y: auto;
+            resize: vertical;
+        }
+
+        button {
+            padding: 10px;
+            margin-top: 15px;
+            width: 100%;
+            height: 45px;
+            font-size: 18px;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .error {
+            color: red;
+            margin-top: 10px;
+        }
+
+        .student-list {
+            margin-top: 30px;
+            width: 100%;
+            text-align: left;
+        }
+
+        .student-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .student-item span {
+            flex-grow: 1;
+        }
+
+        .student-item button {
+            height: 40px;
+            width: 100px;
+            padding: 0;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .student-item button:hover {
+            background-color: darkred;
+        }
+
+        .student-item button:active {
+            transform: scale(0.98);
+        }
+
+        .top-left {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+
+        .dashboard-container {
+            display: flex;
+            align-items: center;
+        }
+
+        .dashboard-btn {
+            font-size: 20px;
+            margin-right: 10px;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .dashboard-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+<div class="top-left">
+    <div class="dashboard-container">
+        <button class="dashboard-btn" id="dashboardButton">Dashboard</button>
+    </div>
+</div>
+
+<div class="container">
+    <h1>MANAGE CLASSES</h1>
+
+    <div>
+        <label for="classSelect">Select Class:</label>
+        <select id="classSelect"></select>
+        <div id="errorMessage" class="error"></div>
+    </div>
+
+    <div>
+        <label for="newClass"></label><input type="text" id="newClass" placeholder="New Class Name" autocomplete="off" required>
+        <button id="addClassBtn">Add Class</button>
+        <button id="removeClassBtn">Remove Selected Class</button>
+    </div>
+
+    <div class="student-list">
+        <h2>Manage Students</h2>
+        <label for="studentName">Student Name:</label>
+        <textarea id="studentName" placeholder="Write students (one student per line),
+Student format 1: NAME SURNAME NUMBER,
+Student format 2: NUMBER NAME SURNAME" autocomplete="off" required></textarea>
+        <button id="addStudentBtn">Add Student</button>
+
+        <h2>Submit Student File</h2>
+        <label for="studentFile">Upload Student List (Excel):</label>
+        <input type="file" id="studentFile" accept=".xlsx">
+
+        <h2 id="studentList">Student List</h2>
+        <div id="studentListContainer"></div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="../javascript/classes.js"></script>
+</body>
+</html>
